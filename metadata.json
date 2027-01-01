@@ -2,8 +2,8 @@
   "name": "Time Warp Brooklyn 2027",
   "symbol": "WARP27",
   "description": "Commemorative coin for Time Warp Brooklyn, New Year's Eve 2027 — the night of Dec 31, 2026 into Jan 1, 2027, at a secret warehouse off Jefferson Street, Bushwick, Brooklyn (10PM–6AM). Fixed supply of 2,027,000,000, deployable only after the midnight ball drop (Unix 1798779600). Made by a member of the organizers' circle to commemorate their night; unofficial commemorative memorabilia. Not an investment.",
-  "image": "https://edwin607.github.io/warp27/coin-face-dither-logo-256-holo.png",
-  "external_url": "https://edwin607.github.io/warp27/",
+  "image": "https://raw.githubusercontent.com/edwin607/warp27/main/coin-face-dither-logo-256-holo.png",
+  "external_url": "https://github.com/edwin607/warp27",
   "properties": {
     "event": "Time Warp Brooklyn NYE 2027",
     "event_start": "2026-12-31T22:00:00-05:00",
